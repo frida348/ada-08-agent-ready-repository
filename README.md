@@ -1,5 +1,7 @@
-﻿# ADA-06 · Integración de GitHub MCP
+# ADA-08 Agent-ready repository
 
-Frida Pineda Alvarado · Ingeniería de Software asistida por IA · UADY
+Frida Pineda Alvarado, Software Engineering, UADY.
 
-Repositorio privado de la práctica. Incluye un módulo de búsqueda por nombre y sus pruebas para seguir el cambio desde el Issue hasta el Pull Request. Se ejecutan con `python -B -m unittest discover -s tests -v`.
+This Python library searches customer names. Start with [AGENTS.md](AGENTS.md) for the change workflow. Reproduce the checks from the repository root with `python -B scripts/verify_repo.py`. The standard library is sufficient.
+
+The tag `ada08-baseline` preserves the initial experiment. The readiness audit and experiment reports describe both trials.
